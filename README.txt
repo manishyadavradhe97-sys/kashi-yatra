@@ -1,18 +1,7 @@
-KASHI YATRA WEBSITE
+VARANASI TOUR WEBSITE
 
-HOW TO OPEN
-1. Extract this ZIP file.
-2. Open the extracted folder.
-3. Double-click index.html to open it in Chrome, Edge, or another browser.
-4. Internet is required for the online photographs and Google Fonts.
+Extract the ZIP and keep index.html together with the pictures folder. Open index.html in a browser. All website images are stored locally in pictures/.
 
-IMPORTANT CUSTOMIZATION
-Open index.html in a code editor and find this line:
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
-Replace it with your WhatsApp number including country code, digits only.
-Example format: 919876543210
+Ramnagar Fort has been added to the tourist locations section and the sample Day 3 itinerary.
 
-The booking form currently prepares an enquiry and opens WhatsApp after you add your number.
-The displayed tour packages are sample itineraries; add your confirmed prices and business contact details before publishing.
-
-KASHI YATRA — Developed by Gautam
+Image note: visuals are AI-generated illustrative travel images, not documentary photographs of each exact location.
